@@ -1,0 +1,1 @@
+> Je leert met een team een overzichtpagina te ontwerpen en bouwen op basis van een bestaande API.

@@ -1,4 +1,4 @@
-Ik heb mijn website getest met lighthouse
+Ik heb mijn website getest met lighthouse. Het probleem is voornamelijk het contrast tussen de achtergrond en de elementen die daarvoor staan.
 <br><img width="575" alt="Scherm­afbeelding 2023-03-30 om 14 18 49" src="https://user-images.githubusercontent.com/112861144/228833816-19e6014b-598a-49f6-bc23-ee8c965a775b.png">
 <img width="897" alt="Scherm­afbeelding 2023-03-30 om 14 19 01" src="https://user-images.githubusercontent.com/112861144/228833818-9fca1e77-4868-4322-983b-3fb109bf4861.png">
 <img width="897" alt="Scherm­afbeelding 2023-03-30 om 14 19 12" src="https://user-images.githubusercontent.com/112861144/228833820-afe3a3a0-8a59-4e28-b918-47a13b886aa4.png">

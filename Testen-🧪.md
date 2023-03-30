@@ -1,5 +1,5 @@
 Ik heb mijn website getest met lighthouse
-<img width="575" alt="Scherm­afbeelding 2023-03-30 om 14 18 49" src="https://user-images.githubusercontent.com/112861144/228833816-19e6014b-598a-49f6-bc23-ee8c965a775b.png">
+<br><img width="575" alt="Scherm­afbeelding 2023-03-30 om 14 18 49" src="https://user-images.githubusercontent.com/112861144/228833816-19e6014b-598a-49f6-bc23-ee8c965a775b.png">
 <img width="897" alt="Scherm­afbeelding 2023-03-30 om 14 19 01" src="https://user-images.githubusercontent.com/112861144/228833818-9fca1e77-4868-4322-983b-3fb109bf4861.png">
 <img width="897" alt="Scherm­afbeelding 2023-03-30 om 14 19 12" src="https://user-images.githubusercontent.com/112861144/228833820-afe3a3a0-8a59-4e28-b918-47a13b886aa4.png">
 <img width="899" alt="Scherm­afbeelding 2023-03-30 om 14 19 24" src="https://user-images.githubusercontent.com/112861144/228833822-8983fdf4-2a4b-44d7-b11f-0d2393590683.png">

@@ -6,7 +6,7 @@ Er word een afbeelding geladen. Deze word geladen door [img src="/<%=squad.slug%
 
 [<%= squad.name %>](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L75) De squad name word geladen in de titel van de desbetreffende squad. 
 
-De [buttons](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L78-L84) naar de squads zijn opgebouwd uit 3 verschillende a href's: <a href="/?squad=squad-a-2022"> met achter de "?squad=" alle 3 hun eigen slug. [De button van de kijklijst](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L83) heeft geen link, omdat daar geen pagina voor is gemaakt.
+De [buttons](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L78-L84) naar de squads zijn opgebouwd uit 3 verschillende a href's: a href="/?squad=squad-a-2022" met achter de "?squad=" alle 3 hun eigen slug. [De button van de kijklijst](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L83) heeft geen link, omdat daar geen pagina voor is gemaakt.
 
 ## Index
 

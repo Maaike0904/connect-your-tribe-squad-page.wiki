@@ -36,3 +36,6 @@ Je kunt de squadleden sorteren op voornaam met de volgende code: [a href="/?squa
 
 ## Footer
 [Copyright](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/foot.ejs#L2) is toegevoegd
+
+## Slider
+[Dit](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/index.ejs#L4) is hoe ik de slider heb opgezet in mijn ejs-bestand. Ik heb de class van de slider van de komedieseries opgezet met [display: grid, grid-auto-flow: column, grid-auto-columns, overflow-x, overscroll-behavior-inline: contain](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/public/style.css#L206-L217)

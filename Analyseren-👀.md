@@ -2,7 +2,7 @@
 
 In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren en formuleer je een aantal uitgangspunten waar je ontwerp aan moet voldoen.
 
-**Doel van deze opdracht:** Je leert met een team een overzichtpagina te ontwerpen en bouwen op basis van een bestaande API.
+**Doel van deze opdracht:** Je leert met een team een overzichtpagina te ontwerpen en bouwen op basis van een bestaande API (Whois.fdnd).
 
 ## Ideeën genereren
 Mijn groepje heeft gekeken naar exacte en ambigue elementen. De exacte elementen staan eigenlijk vast, en veranderen niet. En de Ambigue elementen kunnen veranderen. Zoals je aan de pijlen kunt zien, zijn sommige waardes redelijk vast maar kunnen ze evengoed nog veranderen (zie telefoonnummer, woonplaats, geloof). 

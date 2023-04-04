@@ -1,7 +1,7 @@
 ## Development lifecycle
 * [Analyseren](https://github.com/Maaike0904/connect-your-tribe-squad-page/wiki/Analyseren-%F0%9F%91%80)
 * [Ontwerpen](https://github.com/Maaike0904/connect-your-tribe-squad-page/wiki/Ontwerpen--%E2%9C%8F%EF%B8%8F)
-* [Bouwen]
+* [Bouwen](https://github.com/Maaike0904/connect-your-tribe-squad-page/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F)
 * [Integreren]
 * [Testen]
 

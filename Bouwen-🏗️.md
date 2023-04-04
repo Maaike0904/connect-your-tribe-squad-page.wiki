@@ -19,5 +19,7 @@ Als er een foto(avatar) word gevonden (met member.avatar), laat deze dan zien. E
 
 De informatie van de student komt onder de avatar te staan. (voornaam, prefix en achteraam). Dit is gedaan met [member.name, member.prefix en member surname](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/index.ejs#L31).
 
+De [section van de dramaseries](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/index.ejs#L40-L95) is op dezelfde manier opgebouwd, alleen heeft het een andere titel.
+
 ## Footer
 [Copyright](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/foot.ejs#L2) is toegevoegd

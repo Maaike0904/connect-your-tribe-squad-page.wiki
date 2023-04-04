@@ -1,9 +1,9 @@
 ## Development lifecycle
-* Analyseren
-* Ontwerpen
-* Bouwen
-* Integreren
-* Testen
+* [Analyseren](https://github.com/Maaike0904/connect-your-tribe-squad-page/wiki/Analyseren-%F0%9F%91%80)
+* [Ontwerpen]
+* [Bouwen]
+* [Integreren]
+* [Testen]
 
 ## Defenitions of done
 

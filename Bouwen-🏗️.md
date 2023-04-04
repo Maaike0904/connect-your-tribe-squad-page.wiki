@@ -9,5 +9,7 @@ Er word een afbeelding geladen. Deze word geladen door [img src="/<%=squad.slug%
 De [buttons](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L78-L84) naar de squads zijn opgebouwd uit 3 verschillende a href's: a href="/?squad=squad-a-2022" met achter de "?squad=" alle 3 hun eigen slug. [De button van de kijklijst](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L83) heeft geen link, omdat daar geen pagina voor is gemaakt.
 
 ## Index
+Je kunt de squadleden sorteren op voornaam met de volgende code: [a href="/?squad=<%= squad.slug %>&orderBy=name" class="order-by-name" >Sorteer op voornaam /a ](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/index.ejs#L7-L10)
 
 ## Footer
+[Copyright](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/foot.ejs#L2) is toegevoegd

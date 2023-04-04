@@ -1,5 +1,5 @@
 ## Header
-Ik wilde 2 verschillende sections maken in mijn `[nav](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L26-L67)`. Dit omdat er een deel links begon in het menu, en een deel rechts. Zoals hier: 
+Ik wilde 2 verschillende sections maken in mijn [nav](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L26-L67). Dit omdat er een deel links begon in het menu, en een deel rechts. Zoals hier: 
 ![WhatsApp Image 2023-04-04 at 21 52 55](https://user-images.githubusercontent.com/112861144/229905235-f9e405b9-7881-4bf7-91b5-c58a4164f55e.jpeg)
 
 Er word een afbeelding geladen. Deze word geladen door [img src="/<%=squad.slug%>.jpg" class="headerfoto"](https://github.com/Maaike0904/connect-your-tribe-squad-page/blob/374336ea292b49f625a04ce35ca65ed68f4a4981/views/partials/head.ejs#L70-L71). De squad namen van de header images (van de squads) zijn vernoemd naar de squad slug en eindigen allemaal met jpg. Zo zijn ze dus vanuit de data-naam te laden.

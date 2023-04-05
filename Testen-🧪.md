@@ -6,4 +6,5 @@ Ik heb mijn website getest met lighthouse. Het probleem is voornamelijk het cont
 <img width="898" alt="Scherm­afbeelding 2023-03-30 om 14 19 33" src="https://user-images.githubusercontent.com/112861144/228833824-8e6a3da1-bf56-440d-93a9-0bf15710ffa7.png">
 
 ### Nabespreking met de groep
-We hebben nog een kampvuursessie gehouden na de presentatie van ons werk.
+We hebben nog een kampvuursessie gehouden na de presentatie van ons werk. We hebben besproken wat er goed ging bij mij (Ivar, Nazneen en ik) en wat we de volgende keer beter kunnen doen.
+![WhatsApp Image 2023-04-05 at 14 56 22](https://user-images.githubusercontent.com/112861144/230087020-1aa6da7d-50ad-4251-8549-8dd658f5bad7.jpeg)

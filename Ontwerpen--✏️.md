@@ -9,7 +9,7 @@ Voor de bespreking had ik nog niet veel geschetst, maar wat ik had heb ik aan mi
 Na het bespreken van de schetsen kwam ik op nieuwe ideeën.
 ![WhatsApp Image 2023-03-30 at 14 05 55](https://user-images.githubusercontent.com/112861144/228830695-725bb17f-7331-4b57-8788-57b51073a062.jpeg)
 
-### Idee 5 verder uitgeschetst
+### Breakdown schets - idee 5
 Ik heb idee 5 verder uitgeschetst met een breakdown schets.
 ![WhatsApp Image 2023-04-05 at 12 02 47](https://user-images.githubusercontent.com/112861144/230049438-d758e381-00c2-4b5f-aa77-4d368741297b.jpeg)
 ![WhatsApp Image 2023-04-05 at 12 02 30](https://user-images.githubusercontent.com/112861144/230049454-4691de30-6512-4c13-bc00-9382b1ebab35.jpeg)
